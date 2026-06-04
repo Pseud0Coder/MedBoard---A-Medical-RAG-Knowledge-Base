@@ -1,0 +1,11 @@
+llama-index
+llama-parse
+llama-index-vector-stores-qdrant
+qdrant-client
+openai
+pydantic
+python-dotenv
+gradio
+nest-asyncio
+llama-index-llms-gemini
+llama-index-embeddings-gemini

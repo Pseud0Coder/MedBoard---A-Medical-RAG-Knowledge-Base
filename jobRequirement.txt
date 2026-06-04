@@ -1,0 +1,28 @@
+Summary
+I am an ENT surgeon seeking an experienced AI/LLM developer to build a Retrieval-Augmented Generation (RAG) knowledge base for medical journal articles. The system will ingest PDF research papers, generate structured summaries, provide citation-backed answers, and allow semantic search across a growing literature collection. Experience with RAG, vector databases, OpenAI APIs, PDF ingestion, LangChain or LlamaIndex is strongly preferred.
+
+Less than 30 hrs/week
+Hourly
+1 to 3 months
+
+Intermediate
+I am looking for a mix of experience and value
+
+Project Type: Ongoing project
+You will be asked to answer the following questions when submitting a proposal:
+
+Applications without prior RAG, semantic search, or document retrieval experience will not be considered.
+Describe a RAG system you have personally built. What technologies did you use?
+Have you built a system that ingests PDFs and returns answers with citations? Please provide screenshots, demos or GitHub links.
+Which vector databases have you worked with? (Chroma, Qdrant, Pinecone, Weaviate, LanceDB, etc.)
+If you were building this project, what architecture would you recommend?
+Skills and Expertise
+Mandatory skills
+Python
+OpenAI API
+Retrieval Augmented Generation
+LlamaIndex
+Vector Database
+LangChain
+Machine Learning
+Natural Language Processing

@@ -1,0 +1,36 @@
+# Virtual Environments
+venv/
+venv_py13/
+venv_stable/
+.venv/
+env/
+
+# Python Cache & Build
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Node.js
+node_modules/
+frontend/node_modules/
+
+# Frontend builds & caches
+dist/
+frontend/dist/
+.svelte-kit/
+.vite/
+.eslintcache
+
+# Local Environment Variables (API Keys)
+.env
+backend/.env
+
+# Local Database & User Uploaded Data
+backend/qdrant_db/
+backend/data/*
+!backend/data/.gitkeep
+
+# System files
+.DS_Store
